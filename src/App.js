@@ -1,6 +1,7 @@
 import React, { Component } from "react";
 import Layout from "./hoc/Layout/Layout";
 import BurgerBuilder from "./containers/BurgerBuilder/BurgerBuilder";
+import Marketing from "./components/Marketing/Marketing";
 
 import { Route, Switch, withRouter, Redirect } from "react-router-dom";
 
@@ -28,6 +29,7 @@ class App extends Component {
   render() {
     let routes = (
       <Switch>
+        <Route path="/marketing" component={Marketing}></Route>
         <Route path="/auth" component={asyncAuth}></Route>
         <Route path="/" exact component={BurgerBuilder}></Route>
         <Redirect to="/" />
@@ -36,6 +38,7 @@ class App extends Component {
     if (this.props.isAuthenticated) {
       routes = (
         <Switch>
+          <Route path="/marketing" component={Marketing}></Route>
           <Route path="/checkout" component={asyncCheckout}></Route>
           <Route path="/orders" component={asyncOrders}></Route>
           <Route path="/logout" component={Logout}></Route>
