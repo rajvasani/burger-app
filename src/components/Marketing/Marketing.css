@@ -1,0 +1,69 @@
+.Marketing {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+  text-align: center;
+}
+
+.Hero {
+  padding: 48px 16px;
+}
+
+.Eyebrow {
+  color: #cf8f2e;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.Hero h1 {
+  font-size: 44px;
+  line-height: 1.1;
+  margin: 16px 0;
+}
+
+.Subtitle {
+  color: #555;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0 auto 32px;
+  max-width: 640px;
+}
+
+.Cta,
+.SecondaryCta {
+  background: #cf8f2e;
+  border-radius: 4px;
+  color: white;
+  display: inline-block;
+  font-weight: bold;
+  padding: 14px 28px;
+  text-decoration: none;
+}
+
+.Cta:hover,
+.SecondaryCta:hover {
+  background: #a56f1d;
+}
+
+.Features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin: 32px 0;
+}
+
+.Features article {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  flex: 1 1 240px;
+  padding: 24px;
+}
+
+.Offer {
+  background: #fff8ec;
+  border-radius: 8px;
+  padding: 32px 16px;
+}
